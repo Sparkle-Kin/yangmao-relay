@@ -1,253 +1,433 @@
 {
-  "updatedAt": "2026-12-10T10:39:32.763Z",
+  "updatedAt": "2026-12-11T03:54:56.286Z",
   "sources": {
     "linuxdo": {
-      "ok": false,
-      "count": 0,
-      "items": [],
-      "error": "RSS 抓到 0 条：Unexpected token 'T', \"Too Many Requests\" is not valid JSON"
+      "ok": true,
+      "count": 30,
+      "items": [
+        {
+          "title": "关于openspec使用的问题",
+          "link": "https://linux.do/t/topic/3341488",
+          "pubDate": "2026-12-11T03:53:56.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "坏了坏了，好日子没了",
+          "link": "https://linux.do/t/topic/3341485",
+          "pubDate": "2026-12-11T03:53:37.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "看看有没有病友",
+          "link": "https://linux.do/t/topic/3341482",
+          "pubDate": "2026-12-11T03:53:09.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "“自住就不亏”的言论，到底这些人真这么想，还是给别人洗脑，拉人上车啊？",
+          "link": "https://linux.do/t/topic/3341478",
+          "pubDate": "2026-12-11T03:52:12.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "印度科学家发现蚊子潜在弱点，有望帮助维持常用杀虫剂防治效果",
+          "link": "https://linux.do/t/topic/3341476",
+          "pubDate": "2026-12-11T03:51:40.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "有低价视频模型渠道吗",
+          "link": "https://linux.do/t/topic/3341471",
+          "pubDate": "2026-12-11T03:51:12.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "现在还有多少人在坚持刷LeetCode？",
+          "link": "https://linux.do/t/topic/3341467",
+          "pubDate": "2026-12-11T03:50:58.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "佬们现在用什么方式听歌",
+          "link": "https://linux.do/t/topic/3341465",
+          "pubDate": "2026-12-11T03:50:30.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "豆包适合用来反代吗",
+          "link": "https://linux.do/t/topic/3341457",
+          "pubDate": "2026-12-11T03:49:38.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "gemini 似乎有官方反代了",
+          "link": "https://linux.do/t/topic/3341455",
+          "pubDate": "2026-12-11T03:49:28.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "反重力插件求推荐",
+          "link": "https://linux.do/t/topic/3341445",
+          "pubDate": "2026-12-11T03:48:48.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "各位佬对harness层的RSI有什么见解？",
+          "link": "https://linux.do/t/topic/3341437",
+          "pubDate": "2026-12-11T03:47:58.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "现在还有稳定能充值claude的方式吗？",
+          "link": "https://linux.do/t/topic/3341421",
+          "pubDate": "2026-12-11T03:46:03.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "我这个情况是不会可以开通玻区的Gemini ultra 20x了？",
+          "link": "https://linux.do/t/topic/3341418",
+          "pubDate": "2026-12-11T03:45:31.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "A/送Pro，真的假的？",
+          "link": "https://linux.do/t/topic/3341417",
+          "pubDate": "2026-12-11T03:45:31.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "vibe coding = 刷短视频",
+          "link": "https://linux.do/t/topic/3341416",
+          "pubDate": "2026-12-11T03:45:26.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "很好奇各位用gemini是通过Antigravity哪个软件呢",
+          "link": "https://linux.do/t/topic/3341400",
+          "pubDate": "2026-12-11T03:43:13.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "6.2astra xhigh新版鹈鹕吗？",
+          "link": "https://linux.do/t/topic/3341399",
+          "pubDate": "2026-12-11T03:42:46.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "最近内存、硬盘好像跳水了，想扩充一下",
+          "link": "https://linux.do/t/topic/3341392",
+          "pubDate": "2026-12-11T03:42:24.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "突然觉得现在用 AI 干活还是太低效了，全靠“发指令-等回复”这种单向拉锯，有没有更好的路子？佬们有没有思考过这个问题🤔",
+          "link": "https://linux.do/t/topic/3341389",
+          "pubDate": "2026-12-11T03:41:40.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "想问下大家，现在主流的编程工具，codex（cli或app），Claudecode，pi，DSH，这几种最后还是回归到哪一个了？",
+          "link": "https://linux.do/t/topic/3341386",
+          "pubDate": "2026-12-11T03:41:16.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "求 小 鸡 推 荐",
+          "link": "https://linux.do/t/topic/3341379",
+          "pubDate": "2026-12-11T03:40:16.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "四年多，房价腰斩",
+          "link": "https://linux.do/t/topic/3341375",
+          "pubDate": "2026-12-11T03:39:45.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "佬们上班用的模型都是自掏腰包吗",
+          "link": "https://linux.do/t/topic/3341374",
+          "pubDate": "2026-12-11T03:39:45.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "分享一下我使用 Claude 的一些心得",
+          "link": "https://linux.do/t/topic/3341370",
+          "pubDate": "2026-12-11T03:39:22.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "grok bot 路由问题。我这个有点不对吧？为啥一直是 qwen 啊？",
+          "link": "https://linux.do/t/topic/3341363",
+          "pubDate": "2026-12-11T03:38:21.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "北京宽带有人办理过吗",
+          "link": "https://linux.do/t/topic/3341361",
+          "pubDate": "2026-12-11T03:37:52.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "【开源自荐】给 GTA VI 做了个跨平台中英字幕副屏（Mac 图形版 / Docker + iPhone/iPad 扫码直连）",
+          "link": "https://linux.do/t/topic/3341360",
+          "pubDate": "2026-12-11T03:37:22.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "感觉好多以前想做的东西都是刻舟求剑",
+          "link": "https://linux.do/t/topic/3341345",
+          "pubDate": "2026-12-11T03:36:00.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "佬们碰到过这种情况吗，我的claude只能一个机器登陆了",
+          "link": "https://linux.do/t/topic/3341344",
+          "pubDate": "2026-12-11T03:35:51.000Z",
+          "source": "LINUX DO"
+        }
+      ]
     },
     "cjx8": {
       "ok": true,
       "count": 40,
       "items": [
         {
-          "title": "赚平安特邀20润",
-          "link": "https://cjx8.com/post/2254017",
+          "title": "白洁丽雅60支新疆棉男内裤4条24.9元包邮",
+          "link": "https://cjx8.com/post/2256603",
           "pubDate": null,
           "source": "超级线报"
         },
         {
-          "title": "夕光明优倍高钙鲜奶185ml*10瓶+冷鲜牛乳200ml*2瓶 35.3元",
-          "link": "https://cjx8.com/post/2254016",
+          "title": "白戈美其靴子合集19.8元+淘金币抵扣12.47元",
+          "link": "https://cjx8.com/post/2256602",
           "pubDate": null,
           "source": "超级线报"
         },
         {
-          "title": "丐直接领网页链接",
-          "link": "https://cjx8.com/post/2254015",
+          "title": "鬼elis爱璐茜卫生巾250mm104片22.7元，优勤透明挂钩30个",
+          "link": "https://cjx8.com/post/2256601",
           "pubDate": null,
           "source": "超级线报"
         },
         {
-          "title": "丐南网在线深圳用户：账单管理+游戏任务攻略",
-          "link": "https://cjx8.com/post/2254014",
+          "title": "酱大众点评评友节任务抽奖，今日霸王茶姬，卡12点",
+          "link": "https://cjx8.com/post/2256600",
           "pubDate": null,
           "source": "超级线报"
         },
         {
-          "title": "丐京东：0.9元牛油果护手霜80g+懒人抹布50张+0.99元老牌雪花膏1盒",
-          "link": "https://cjx8.com/post/2254013",
+          "title": "鬼城野医生377美白精华38g 弹9.5折后107.93元 京东黑五红包200-20",
+          "link": "https://cjx8.com/post/2256599",
           "pubDate": null,
           "source": "超级线报"
         },
         {
-          "title": "菜妍美日记贡菜干30g*3包，折2.97/包，拍下8.9元",
-          "link": "https://cjx8.com/post/2254012",
+          "title": "花百思图真皮厚底勃肯鞋T1367CM6+3CE眼影套装，164元起",
+          "link": "https://cjx8.com/post/2256597",
           "pubDate": null,
           "source": "超级线报"
         },
         {
-          "title": "奇深圳电费优惠：做任务拿次数，暂无水",
-          "link": "https://cjx8.com/post/2254008",
+          "title": "咕大众点评12点卡点抢购攻略",
+          "link": "https://cjx8.com/post/2256598",
           "pubDate": null,
           "source": "超级线报"
         },
         {
-          "title": "屁怡丽丝尔优悦保湿水60ml+乳50ml清爽型 31.25元效期至27年12月",
-          "link": "https://cjx8.com/post/2254007",
+          "title": "丐美团爷爷不泡茶0.1元喝新品，大众点评评友周末派千份实物，美团好店888领32-16",
+          "link": "https://cjx8.com/post/2256595",
           "pubDate": null,
           "source": "超级线报"
         },
         {
-          "title": "奇南网福利：多刷新试试卡，优惠链接直达",
-          "link": "https://cjx8.com/post/2254005",
+          "title": "好猫超：elis爱璐茜卫生巾104片22.71元，优勤透明挂钩30个",
+          "link": "https://cjx8.com/post/2256596",
           "pubDate": null,
           "source": "超级线报"
         },
         {
-          "title": "妖蒙牛纯牛奶200ml×54盒，领券后64.9元，折1.2元/盒",
-          "link": "https://cjx8.com/post/2254011",
+          "title": "奇优酷云包场《火场追凶》新剧 12:00/18:00各领10分钟 10666+666份",
+          "link": "https://cjx8.com/post/2256590",
           "pubDate": null,
           "source": "超级线报"
         },
         {
-          "title": "丐纤手旗舰店瓜子花生任选12.9元/2袋(500g)",
-          "link": "https://cjx8.com/post/2254010",
+          "title": "菜泸州老窖六年窖头曲52度500ml*8瓶409元，领85折券",
+          "link": "https://cjx8.com/post/2256591",
           "pubDate": null,
           "source": "超级线报"
         },
         {
-          "title": "光斯凯奇羽绒服319元、针织裤99元、熊猫鞋199元，领5折优惠",
-          "link": "https://cjx8.com/post/2254004",
+          "title": "菜易茗金居老陈皮干25g*10袋，折后3.99元/袋",
+          "link": "https://cjx8.com/post/2256592",
           "pubDate": null,
           "source": "超级线报"
         },
         {
-          "title": "咕飞机火车票立减15元优惠",
-          "link": "https://cjx8.com/post/2254006",
+          "title": "菜正大食品速食合集：胡萝卜粉丝包+奥尔良鸡腿包各6只，领200-20券，Plus首购3件31.51元",
+          "link": "https://cjx8.com/post/2256593",
           "pubDate": null,
           "source": "超级线报"
         },
         {
-          "title": "菜特步羽翼有暖气立领羽绒服149元领拍",
-          "link": "https://cjx8.com/post/2254009",
+          "title": "花鸭鸭时空道宇联名长款羽绒服220g充绒 叠200-25券，直播间162元",
+          "link": "https://cjx8.com/post/2256589",
           "pubDate": null,
           "source": "超级线报"
         },
         {
-          "title": "咕华为手机负一屏日日有礼+交通卡充值可退套现攻略",
-          "link": "https://cjx8.com/post/2254000",
+          "title": "夕茉寻肌底衣保暖内衣凑40-50左右，领券+叠金币凑单可退",
+          "link": "https://cjx8.com/post/2256586",
           "pubDate": null,
           "source": "超级线报"
         },
         {
-          "title": "奇滴滴打车5折券+花小猪2-10元券，打车优惠汇总",
-          "link": "https://cjx8.com/post/2253996",
+          "title": "光有棵树女士纯棉三角裤3条24.9元，内衣59-40",
+          "link": "https://cjx8.com/post/2256585",
           "pubDate": null,
           "source": "超级线报"
         },
         {
-          "title": "赚成都银行刷刷乐支付三笔10元，水了8元，如图",
-          "link": "https://cjx8.com/post/2254001",
+          "title": "丐美团整点抢16-16闪购蜷 免单抽免单 零食免单 鲜果888抽20券",
+          "link": "https://cjx8.com/post/2256584",
           "pubDate": null,
           "source": "超级线报"
         },
         {
-          "title": "屁倍膳健净肤美背沐浴露1L，限时补贴2券，4.45元起",
-          "link": "https://cjx8.com/post/2253995",
+          "title": "好城野医生377美白精华38g 凑后107.93元",
+          "link": "https://cjx8.com/post/2256588",
           "pubDate": null,
           "source": "超级线报"
         },
         {
-          "title": "敌蒙牛低脂高钙牛奶250ml*24盒，补贴后17.06元",
-          "link": "https://cjx8.com/post/2254002",
+          "title": "夕茉寻肌底衣保暖内衣 凑40-50左右 领券+礼金+桃币",
+          "link": "https://cjx8.com/post/2256583",
           "pubDate": null,
           "source": "超级线报"
         },
         {
-          "title": "奇淘宝签到红包：每日随机红包或能量，7天最高666元",
-          "link": "https://cjx8.com/post/2253994",
+          "title": "菜城野医生377美白精华38g 弹9.5折后107.93 需APP加购",
+          "link": "https://cjx8.com/post/2256594",
           "pubDate": null,
           "source": "超级线报"
         },
         {
-          "title": "妖蒙牛纯牛奶250ml*24包 拍1件23.71返15赠金",
-          "link": "https://cjx8.com/post/2253999",
+          "title": "妖LALAPERCARE花洒+三利马桶垫+赫钧挂钩 凑后48.5元",
+          "link": "https://cjx8.com/post/2256587",
           "pubDate": null,
           "source": "超级线报"
         },
         {
-          "title": "丐南网商城抽2.88元优惠券",
-          "link": "https://cjx8.com/post/2253997",
+          "title": "牙elis爱璐茜卫生巾104片+优勤挂钩，凑单后22.71元",
+          "link": "https://cjx8.com/post/2256579",
           "pubDate": null,
           "source": "超级线报"
         },
         {
-          "title": "丐古驰彩妆粉色粉底刷9.9元",
-          "link": "https://cjx8.com/post/2253998",
+          "title": "牙城野医生377美白精华38g凑单107.93元，东200-20黑五券",
+          "link": "https://cjx8.com/post/2256580",
           "pubDate": null,
           "source": "超级线报"
         },
         {
-          "title": "屁麦西恩原味卷饼270g 8英寸6片装，3.9元限时券",
-          "link": "https://cjx8.com/post/2253993",
+          "title": "菜上鲜爆汁鸡米花3斤*3，69.9元反12卡，实折6.4元/斤",
+          "link": "https://cjx8.com/post/2256581",
           "pubDate": null,
           "source": "超级线报"
         },
         {
-          "title": "菜古驰彩妆粉色粉底刷，9.9元",
-          "link": "https://cjx8.com/post/2254003",
+          "title": "敌千味央厨香脆藕盒400克，兴客坊，4.82元",
+          "link": "https://cjx8.com/post/2256576",
           "pubDate": null,
           "source": "超级线报"
         },
         {
-          "title": "光蒙牛纯牛奶250ml*24包，先领抵扣23.71元返15赠金",
-          "link": "https://cjx8.com/post/2253989",
+          "title": "奇12点0.1元抢奶茶，大众点评周末派，淘宝闪购抽奶茶",
+          "link": "https://cjx8.com/post/2256578",
           "pubDate": null,
           "source": "超级线报"
         },
         {
-          "title": "妖古驰粉色粉底刷，9.9元",
-          "link": "https://cjx8.com/post/2253991",
+          "title": "好LALAPERCARE五重过滤香氛花洒，凑后48.58元",
+          "link": "https://cjx8.com/post/2256575",
           "pubDate": null,
           "source": "超级线报"
         },
         {
-          "title": "拼安克240w数据线➕屏显头，一套137-fl27= 110r",
-          "link": "https://cjx8.com/post/2253986",
+          "title": "敌顺丰包邮【凡人乐】可生食鸡蛋50g*30枚20.5元",
+          "link": "https://cjx8.com/post/2256577",
           "pubDate": null,
           "source": "超级线报"
         },
         {
-          "title": "光雨森洗脸巾悬挂式110抽*2提11.9，雨森抽纸84抽*20包24.9",
-          "link": "https://cjx8.com/post/2253990",
+          "title": "菜LALAPERCARE香氛花洒48.58元，凑单两款",
+          "link": "https://cjx8.com/post/2256582",
           "pubDate": null,
           "source": "超级线报"
         },
         {
-          "title": "妖北京补贴35 蒙牛低脂高钙牛奶250ml*24盒 17.06元",
-          "link": "https://cjx8.com/post/2253992",
+          "title": "牙LALAPERCARE五重过滤香氛花洒48.58元",
+          "link": "https://cjx8.com/post/2256572",
           "pubDate": null,
           "source": "超级线报"
         },
         {
-          "title": "屁古驰彩妆粉色粉底刷9.9元",
-          "link": "https://cjx8.com/post/2253984",
+          "title": "丐BG酸奶店小程序1.88元e卡优惠",
+          "link": "https://cjx8.com/post/2256569",
           "pubDate": null,
           "source": "超级线报"
         },
         {
-          "title": "敌尚吧拌饭海苔芝麻碎250g 淘金币拍3+",
-          "link": "https://cjx8.com/post/2253988",
+          "title": "咕微信王者万象棋12.10新活动 iOS专属 一小时起步",
+          "link": "https://cjx8.com/post/2256570",
           "pubDate": null,
           "source": "超级线报"
         },
         {
-          "title": "买刷券小天双环超薄磁吸手机支架19",
-          "link": "https://cjx8.com/post/2253985",
+          "title": "赚微信2元立减金，不限号，有水",
+          "link": "https://cjx8.com/post/2256573",
           "pubDate": null,
           "source": "超级线报"
         },
         {
-          "title": "丐爱奇艺云包场《云初令》云初令，30天一次，7场可选，数量充足",
-          "link": "https://cjx8.com/post/2253979",
+          "title": "光康恩贝蛋白粉400g*2罐69，钙铁锌口服液10支*3盒38.4",
+          "link": "https://cjx8.com/post/2256571",
           "pubDate": null,
           "source": "超级线报"
         },
         {
-          "title": "牙蒙牛纯牛奶250ml*24包，23.71元返15赠金",
-          "link": "https://cjx8.com/post/2253978",
+          "title": "花LILY 100%山羊绒翻领V领针织衫，到手价376.76元",
+          "link": "https://cjx8.com/post/2256564",
           "pubDate": null,
           "source": "超级线报"
         },
         {
-          "title": "屁爱奇艺《云初令》云包场 观看30分钟 30天限领1次 18:30-21:30共9万份",
-          "link": "https://cjx8.com/post/2253982",
+          "title": "赚兴业互得一元",
+          "link": "https://cjx8.com/post/2256567",
           "pubDate": null,
           "source": "超级线报"
         },
         {
-          "title": "光猫超：蒙牛低脂高钙牛奶250ml*24盒，补贴后17.06元",
-          "link": "https://cjx8.com/post/2253981",
+          "title": "花LILY羊驼毛针织衫163.8元，费尔岛提花针织衫164.85元",
+          "link": "https://cjx8.com/post/2256565",
           "pubDate": null,
           "source": "超级线报"
         },
         {
-          "title": "好猫超双12红包领35补贴，蒙牛低脂高钙牛奶250ml*24盒17.06元",
-          "link": "https://cjx8.com/post/2253983",
+          "title": "丐李沁代言LILY提花长袖毛衣，136元限时优惠",
+          "link": "https://cjx8.com/post/2256558",
           "pubDate": null,
           "source": "超级线报"
         },
         {
-          "title": "屁蒙牛大米牛乳200ml*12包，领39-6红包，18.65元返10元",
-          "link": "https://cjx8.com/post/2253977",
+          "title": "丐丐帮羊毛日记的微博直播",
+          "link": "https://cjx8.com/post/2256559",
           "pubDate": null,
           "source": "超级线报"
         },
         {
-          "title": "好京东高姿优惠：面膜100g【13.53】+防晒35ml【12.39】+乳液120g【9.91】",
-          "link": "https://cjx8.com/post/2253974",
+          "title": "白鲜京采沂蒙山黑猪厚前排条4斤46.9元，折11.72/斤包邮",
+          "link": "https://cjx8.com/post/2256563",
           "pubDate": null,
           "source": "超级线报"
         }
