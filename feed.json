@@ -1,10 +1,178 @@
 {
-  "updatedAt": "2026-12-18T19:19:37.631Z",
+  "updatedAt": "2026-12-18T22:55:45.129Z",
   "sources": {
     "linuxdo": {
       "ok": true,
       "count": 30,
       "items": [
+        {
+          "title": "多年不登的X账号上来发现被封了",
+          "link": "https://linux.do/t/topic/3388340",
+          "pubDate": "2026-12-18T22:46:57.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "大家都看看论坛这个人是ai吗",
+          "link": "https://linux.do/t/topic/3388338",
+          "pubDate": "2026-12-18T22:41:55.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "Gemini 可以远程开发！",
+          "link": "https://linux.do/t/topic/3388337",
+          "pubDate": "2026-12-18T22:40:42.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "成功申请Northwest免费域名",
+          "link": "https://linux.do/t/topic/3388328",
+          "pubDate": "2026-12-18T22:18:37.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "日区学生认证 vn机器人又可以过了",
+          "link": "https://linux.do/t/topic/3388326",
+          "pubDate": "2026-12-18T22:16:51.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "佬们一般都用什么反代kiro？",
+          "link": "https://linux.do/t/topic/3388323",
+          "pubDate": "2026-12-18T22:09:43.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "OpenAI 提示词预测模型这么垃圾吗？",
+          "link": "https://linux.do/t/topic/3388308",
+          "pubDate": "2026-12-18T21:55:49.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "让 Mac 版 Gemini 任务模式不再卡「确认」：一个全权限本地 MCP",
+          "link": "https://linux.do/t/topic/3388307",
+          "pubDate": "2026-12-18T21:54:59.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "求助muse code 403 怎么半",
+          "link": "https://linux.do/t/topic/3388297",
+          "pubDate": "2026-12-18T21:27:34.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "正价20刀的Gemini AI也要强制新电话号+新手机验证，用AI真不容易啊",
+          "link": "https://linux.do/t/topic/3388295",
+          "pubDate": "2026-12-18T21:25:37.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "1个付费Claude Pro换去美区20刀Gemini Pro，Neon High真好用",
+          "link": "https://linux.do/t/topic/3388294",
+          "pubDate": "2026-12-18T21:19:00.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "一加15海外版免费领取3个月gemini pro有大佬研究吗",
+          "link": "https://linux.do/t/topic/3388288",
+          "pubDate": "2026-12-18T21:07:10.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "求助，gemini teamx5的高级订阅怎么才能生效？",
+          "link": "https://linux.do/t/topic/3388285",
+          "pubDate": "2026-12-18T21:02:27.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "A/ 涨疯了。。又是12%",
+          "link": "https://linux.do/t/topic/3388282",
+          "pubDate": "2026-12-18T20:57:41.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "求推荐稳定的美国节点",
+          "link": "https://linux.do/t/topic/3388278",
+          "pubDate": "2026-12-18T20:43:57.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "Gemini Helium 体验不太好",
+          "link": "https://linux.do/t/topic/3388272",
+          "pubDate": "2026-12-18T20:34:00.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "有没有人来欣赏偶手搓到五点滴优雅 agent……",
+          "link": "https://linux.do/t/topic/3388271",
+          "pubDate": "2026-12-18T20:32:31.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "Gemini Team额度哪里是x5了? 加4人在试用期也不会共享额度",
+          "link": "https://linux.do/t/topic/3388270",
+          "pubDate": "2026-12-18T20:29:18.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "google pro可以挂mapaie上面使用吗",
+          "link": "https://linux.do/t/topic/3388268",
+          "pubDate": "2026-12-18T20:25:29.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "gemini team 跟前几天f1一样的，类似后付费",
+          "link": "https://linux.do/t/topic/3388266",
+          "pubDate": "2026-12-18T20:16:47.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "想问问各位佬,500Pro只需要2.6k吗,以色列区的",
+          "link": "https://linux.do/t/topic/3388264",
+          "pubDate": "2026-12-18T20:12:09.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "Helium 不停报 Agent execution terminated due to error，几乎没法用，换成 Hydrogen 就正常",
+          "link": "https://linux.do/t/topic/3388263",
+          "pubDate": "2026-12-18T20:10:26.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "谷歌在Gemini直接用氦替换氢没看懂",
+          "link": "https://linux.do/t/topic/3388261",
+          "pubDate": "2026-12-18T20:02:33.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "AI 时代开发最终的归宿或许是测试",
+          "link": "https://linux.do/t/topic/3388254",
+          "pubDate": "2026-12-18T19:50:24.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "0元（域名用已有的）撸的gemini team看来需要至少买个workspace starter",
+          "link": "https://linux.do/t/topic/3388248",
+          "pubDate": "2026-12-18T19:39:10.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "GPT订阅什么情况下会降智",
+          "link": "https://linux.do/t/topic/3388243",
+          "pubDate": "2026-12-18T19:32:58.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "谁和谁相似？谁蒸馏了谁？Epoch AI 测了中美法加四国 20 公司的131 款模型。部分与 A＼有出入",
+          "link": "https://linux.do/t/topic/3388237",
+          "pubDate": "2026-12-18T19:29:32.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "问题来了，刚撸了gemini team，怎么在antigravity app里做切换啊",
+          "link": "https://linux.do/t/topic/3388236",
+          "pubDate": "2026-12-18T19:27:31.000Z",
+          "source": "LINUX DO"
+        },
         {
           "title": "关于多 agent 协作 bot",
           "link": "https://linux.do/t/topic/3388232",
@@ -16,174 +184,6 @@
           "link": "https://linux.do/t/topic/3388224",
           "pubDate": "2026-12-18T19:10:57.000Z",
           "source": "LINUX DO"
-        },
-        {
-          "title": "LLM→MCP/Skill→改文档：Neon High和Sonnet 5.5 High快得像跟朋友聊天，GPT 6.2 Sol High想好久才回",
-          "link": "https://linux.do/t/topic/3388222",
-          "pubDate": "2026-12-18T19:10:26.000Z",
-          "source": "LINUX DO"
-        },
-        {
-          "title": "helium初步单题测试",
-          "link": "https://linux.do/t/topic/3388220",
-          "pubDate": "2026-12-18T19:07:24.000Z",
-          "source": "LINUX DO"
-        },
-        {
-          "title": "River AI 推出的开源多智能体编程工具 River Pilot 可以免费使用Kimi 3.1 Pro",
-          "link": "https://linux.do/t/topic/3388215",
-          "pubDate": "2026-12-18T19:04:42.000Z",
-          "source": "LINUX DO"
-        },
-        {
-          "title": "想看看佬们的小尾巴",
-          "link": "https://linux.do/t/topic/3388209",
-          "pubDate": "2026-12-18T18:57:45.000Z",
-          "source": "LINUX DO"
-        },
-        {
-          "title": "各位佬们有 tg 链接吗 签到领 muse token",
-          "link": "https://linux.do/t/topic/3388191",
-          "pubDate": "2026-12-18T18:46:57.000Z",
-          "source": "LINUX DO"
-        },
-        {
-          "title": "在订阅GPT的时候用低价区劣质节点订购 然后使用的时候用家宽节点 会被封号或者降智吗",
-          "link": "https://linux.do/t/topic/3388188",
-          "pubDate": "2026-12-18T18:45:39.000Z",
-          "source": "LINUX DO"
-        },
-        {
-          "title": "google出模型了 helium，好用吗",
-          "link": "https://linux.do/t/topic/3388187",
-          "pubDate": "2026-12-18T18:45:35.000Z",
-          "source": "LINUX DO"
-        },
-        {
-          "title": "helium 过分防御了 好恶心🤮",
-          "link": "https://linux.do/t/topic/3388186",
-          "pubDate": "2026-12-18T18:45:11.000Z",
-          "source": "LINUX DO"
-        },
-        {
-          "title": "Gemini neon的音乐创作能力还是挺让人惊讶的",
-          "link": "https://linux.do/t/topic/3388177",
-          "pubDate": "2026-12-18T18:38:34.000Z",
-          "source": "LINUX DO"
-        },
-        {
-          "title": "哈哈哈 我是新佬 L站太好玩了",
-          "link": "https://linux.do/t/topic/3388173",
-          "pubDate": "2026-12-18T18:36:27.000Z",
-          "source": "LINUX DO"
-        },
-        {
-          "title": "大家怎么搞定Windows应用签名的",
-          "link": "https://linux.do/t/topic/3388158",
-          "pubDate": "2026-12-18T18:28:44.000Z",
-          "source": "LINUX DO"
-        },
-        {
-          "title": "氦吉米上架pixel pro反重力",
-          "link": "https://linux.do/t/topic/3388153",
-          "pubDate": "2026-12-18T18:27:26.000Z",
-          "source": "LINUX DO"
-        },
-        {
-          "title": "谷歌发布氦基米Gemini 4 Helium",
-          "link": "https://linux.do/t/topic/3388143",
-          "pubDate": "2026-12-18T18:23:30.000Z",
-          "source": "LINUX DO"
-        },
-        {
-          "title": "如何解决GPT防御性过高？",
-          "link": "https://linux.do/t/topic/3388137",
-          "pubDate": "2026-12-18T18:18:43.000Z",
-          "source": "LINUX DO"
-        },
-        {
-          "title": "哈哈哈 我是新人终于能换头像了",
-          "link": "https://linux.do/t/topic/3388135",
-          "pubDate": "2026-12-18T18:17:15.000Z",
-          "source": "LINUX DO"
-        },
-        {
-          "title": "【公益API】开源微调了一个 27B 单前向多模态决策/路由/重排/护栏模型 Verdict-27B，在线网页直接体验",
-          "link": "https://linux.do/t/topic/3388128",
-          "pubDate": "2026-12-18T18:10:51.000Z",
-          "source": "LINUX DO"
-        },
-        {
-          "title": "购买日抛plus问题",
-          "link": "https://linux.do/t/topic/3388122",
-          "pubDate": "2026-12-18T18:06:17.000Z",
-          "source": "LINUX DO"
-        },
-        {
-          "title": "Muse换个Q版虚拟人物当成聊天Ai了",
-          "link": "https://linux.do/t/topic/3388118",
-          "pubDate": "2026-12-18T18:04:50.000Z",
-          "source": "LINUX DO"
-        },
-        {
-          "title": "[Mistral 实测] mistral pro额度、速率、首字各方面实测",
-          "link": "https://linux.do/t/topic/3388108",
-          "pubDate": "2026-12-18T18:02:27.000Z",
-          "source": "LINUX DO"
-        },
-        {
-          "title": "Helium速度好快呀",
-          "link": "https://linux.do/t/topic/3388106",
-          "pubDate": "2026-12-18T17:58:09.000Z",
-          "source": "LINUX DO"
-        },
-        {
-          "title": "ChatGPT 额度全量合并了吗？",
-          "link": "https://linux.do/t/topic/3388105",
-          "pubDate": "2026-12-18T17:56:51.000Z",
-          "source": "LINUX DO"
-        },
-        {
-          "title": "【开源推广】agy-trace - 反重力桌面端-上下文等状态显示插件（无注入）",
-          "link": "https://linux.do/t/topic/3388087",
-          "pubDate": "2026-12-18T17:50:36.000Z",
-          "source": "LINUX DO"
-        },
-        {
-          "title": "uulan v1.0.0 release 局部更新机制正式发布",
-          "link": "https://linux.do/t/topic/3388085",
-          "pubDate": "2026-12-18T17:49:29.000Z",
-          "source": "LINUX DO"
-        },
-        {
-          "title": "od完反重力team额度后",
-          "link": "https://linux.do/t/topic/3388080",
-          "pubDate": "2026-12-18T17:46:31.000Z",
-          "source": "LINUX DO"
-        },
-        {
-          "title": "发一波 Fast1 加速站流量包 100G！",
-          "link": "https://linux.do/t/topic/3388073",
-          "pubDate": "2026-12-18T17:43:58.000Z",
-          "source": "LINUX DO"
-        },
-        {
-          "title": "鸡迷你Pro三个号都被清算了",
-          "link": "https://linux.do/t/topic/3388065",
-          "pubDate": "2026-12-18T17:41:05.000Z",
-          "source": "LINUX DO"
-        },
-        {
-          "title": "【RelayFor】更新了前端，发一下注册码",
-          "link": "https://linux.do/t/topic/3388062",
-          "pubDate": "2026-12-18T17:38:50.000Z",
-          "source": "LINUX DO"
-        },
-        {
-          "title": "gemini team额度查询",
-          "link": "https://linux.do/t/topic/3388060",
-          "pubDate": "2026-12-18T17:37:55.000Z",
-          "source": "LINUX DO"
         }
       ]
     },
@@ -191,6 +191,102 @@
       "ok": true,
       "count": 40,
       "items": [
+        {
+          "title": "菜伊利金典纯奶合集：有机纯牛奶200ml*10盒*2箱49.92元，纯牛奶200ml*12盒*2箱49.92元",
+          "link": "https://cjx8.com/post/2278392",
+          "pubDate": null,
+          "source": "超级线报"
+        },
+        {
+          "title": "菜红豆童装：棒球领上衣26.9元，保暖裤29.9元，纯棉内衣套装29.9元",
+          "link": "https://cjx8.com/post/2278391",
+          "pubDate": null,
+          "source": "超级线报"
+        },
+        {
+          "title": "买茉莉飘雪茶反薅4.5",
+          "link": "https://cjx8.com/post/2278389",
+          "pubDate": null,
+          "source": "超级线报"
+        },
+        {
+          "title": "菜佟创东北黄糯玉米棒200g*10个，折1.49/根，拍下14.9元",
+          "link": "https://cjx8.com/post/2278390",
+          "pubDate": null,
+          "source": "超级线报"
+        },
+        {
+          "title": "菜华味亨芒果干600g含赠18.9元，500g黑五优惠",
+          "link": "https://cjx8.com/post/2278388",
+          "pubDate": null,
+          "source": "超级线报"
+        },
+        {
+          "title": "菜HERM'S山形刷头牙刷11支14.9元 折1.35/支",
+          "link": "https://cjx8.com/post/2278387",
+          "pubDate": null,
+          "source": "超级线报"
+        },
+        {
+          "title": "菜百菲酪水牛纯牛奶200ml*10盒*2箱，拍2件103.9元，折2.59/盒",
+          "link": "https://cjx8.com/post/2278386",
+          "pubDate": null,
+          "source": "超级线报"
+        },
+        {
+          "title": "拼母婴 绘本",
+          "link": "https://cjx8.com/post/2278384",
+          "pubDate": null,
+          "source": "超级线报"
+        },
+        {
+          "title": "菜上鲜鸡翅中3斤首购63.9元，折21.3元/斤",
+          "link": "https://cjx8.com/post/2278385",
+          "pubDate": null,
+          "source": "超级线报"
+        },
+        {
+          "title": "买花王泡泡染13元以内一盒，有的颜色应该10元以内",
+          "link": "https://cjx8.com/post/2278381",
+          "pubDate": null,
+          "source": "超级线报"
+        },
+        {
+          "title": "赚拼多多，多人团，20润",
+          "link": "https://cjx8.com/post/2278382",
+          "pubDate": null,
+          "source": "超级线报"
+        },
+        {
+          "title": "菜雪中飞立领轻薄鹅绒羽绒服 女款159元 男款159元",
+          "link": "https://cjx8.com/post/2278383",
+          "pubDate": null,
+          "source": "超级线报"
+        },
+        {
+          "title": "菜喜之郎粘粉摇摇冻117g，任选7件16.9元，折2.4元/桶",
+          "link": "https://cjx8.com/post/2278379",
+          "pubDate": null,
+          "source": "超级线报"
+        },
+        {
+          "title": "赚京东黑五点赞有水",
+          "link": "https://cjx8.com/post/2278378",
+          "pubDate": null,
+          "source": "超级线报"
+        },
+        {
+          "title": "拼刷券买环球雪地靴25",
+          "link": "https://cjx8.com/post/2278377",
+          "pubDate": null,
+          "source": "超级线报"
+        },
+        {
+          "title": "咕新用户还有包",
+          "link": "https://cjx8.com/post/2278376",
+          "pubDate": null,
+          "source": "超级线报"
+        },
         {
           "title": "拼dy刷券48买恒源祥男士保暖内衣",
           "link": "https://cjx8.com/post/2278375",
@@ -206,6 +302,12 @@
         {
           "title": "丐美宜佳15-20元买70元商品，膨胀券+满减券叠加优惠",
           "link": "https://cjx8.com/post/2278373",
+          "pubDate": null,
+          "source": "超级线报"
+        },
+        {
+          "title": "菜良品铺子原味肉脯500g 19.9元领34-15卷",
+          "link": "https://cjx8.com/post/2278380",
           "pubDate": null,
           "source": "超级线报"
         },
@@ -326,108 +428,6 @@
         {
           "title": "奇支付宝搜【摇红包】右侧做任务，前几次有小红包，后面有3元/8元任务：3元免费领支付宝+微信收款码，8元下载蚂蚁财富，不限新老",
           "link": "https://cjx8.com/post/2278352",
-          "pubDate": null,
-          "source": "超级线报"
-        },
-        {
-          "title": "菜得宝Pingu联名柚子香抽纸4层80抽*15包 3首单凑后16.91元",
-          "link": "https://cjx8.com/post/2278355",
-          "pubDate": null,
-          "source": "超级线报"
-        },
-        {
-          "title": "屁得宝Pingu联名柚子香抽纸4层80抽*15包 16.91元",
-          "link": "https://cjx8.com/post/2278350",
-          "pubDate": null,
-          "source": "超级线报"
-        },
-        {
-          "title": "好得宝Pingu联名柚子香抽纸4层80抽*15包，凑后16.91元",
-          "link": "https://cjx8.com/post/2278351",
-          "pubDate": null,
-          "source": "超级线报"
-        },
-        {
-          "title": "牙得宝TEMPO Pingu联名柚子香抽纸4层80抽*15包 首单后16.91",
-          "link": "https://cjx8.com/post/2278348",
-          "pubDate": null,
-          "source": "超级线报"
-        },
-        {
-          "title": "咕QQ游戏中心预约抽奖活动",
-          "link": "https://cjx8.com/post/2278346",
-          "pubDate": null,
-          "source": "超级线报"
-        },
-        {
-          "title": "丐抖音刷券技巧：复制标题搜索，部分符号需调整",
-          "link": "https://cjx8.com/post/2278347",
-          "pubDate": null,
-          "source": "超级线报"
-        },
-        {
-          "title": "买好来（黑人）牙膏15元2斤",
-          "link": "https://cjx8.com/post/2278344",
-          "pubDate": null,
-          "source": "超级线报"
-        },
-        {
-          "title": "牙LULU SALLY内衣8.9元，刷平台券搜索优惠",
-          "link": "https://cjx8.com/post/2278343",
-          "pubDate": null,
-          "source": "超级线报"
-        },
-        {
-          "title": "咕大象新闻组队2LCGCJ，差2人速来",
-          "link": "https://cjx8.com/post/2278342",
-          "pubDate": null,
-          "source": "超级线报"
-        },
-        {
-          "title": "丐京东省钱卡1元购19元包，黑眼圈发文19点截20点瓜分，图书卡答题每日有奖",
-          "link": "https://cjx8.com/post/2278341",
-          "pubDate": null,
-          "source": "超级线报"
-        },
-        {
-          "title": "败京鲜生羊肚菌干货3-5cm 30g，领券14.8",
-          "link": "https://cjx8.com/post/2278345",
-          "pubDate": null,
-          "source": "超级线报"
-        },
-        {
-          "title": "夕纪梵希小羊皮口红，凑单162-167，可退",
-          "link": "https://cjx8.com/post/2278339",
-          "pubDate": null,
-          "source": "超级线报"
-        },
-        {
-          "title": "丐京东黑眼圈发文 0.5+1卡 帖子点赞返随机超市卡",
-          "link": "https://cjx8.com/post/2278338",
-          "pubDate": null,
-          "source": "超级线报"
-        },
-        {
-          "title": "夕瑞珠滴眼液30支18.71",
-          "link": "https://cjx8.com/post/2278340",
-          "pubDate": null,
-          "source": "超级线报"
-        },
-        {
-          "title": "光小西牛纯牛奶200ml*20盒，首单后15.38元，领200-20红包",
-          "link": "https://cjx8.com/post/2278334",
-          "pubDate": null,
-          "source": "超级线报"
-        },
-        {
-          "title": "屁小西牛纯牛奶200ml*20盒，首购4礼金，凑后15.38",
-          "link": "https://cjx8.com/post/2278333",
-          "pubDate": null,
-          "source": "超级线报"
-        },
-        {
-          "title": "好京东PLUS领200-20券+小西牛纯牛奶200ml*20盒15.38元",
-          "link": "https://cjx8.com/post/2278336",
           "pubDate": null,
           "source": "超级线报"
         }
