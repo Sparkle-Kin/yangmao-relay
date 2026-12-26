@@ -1,10 +1,178 @@
 {
-  "updatedAt": "2026-12-26T19:00:43.674Z",
+  "updatedAt": "2026-12-26T22:43:55.647Z",
   "sources": {
     "linuxdo": {
       "ok": true,
       "count": 30,
       "items": [
+        {
+          "title": "12.27gpt 重置了",
+          "link": "https://linux.do/t/topic/3436291",
+          "pubDate": "2026-12-26T22:42:05.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "Tibo已重置",
+          "link": "https://linux.do/t/topic/3436290",
+          "pubDate": "2026-12-26T22:35:05.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "tibo发文15分钟后重置",
+          "link": "https://linux.do/t/topic/3436285",
+          "pubDate": "2026-12-26T22:22:37.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "充分利用 GPT Pro 订阅 - 让 6.3 Astra 来智能转写",
+          "link": "https://linux.do/t/topic/3436275",
+          "pubDate": "2026-12-26T21:49:22.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "我的2233卡注册甲骨文怎么是支付失败？",
+          "link": "https://linux.do/t/topic/3436274",
+          "pubDate": "2026-12-26T21:49:13.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "各位佬们都用的啥浏览器啊",
+          "link": "https://linux.do/t/topic/3436268",
+          "pubDate": "2026-12-26T21:35:30.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "antigravity 不重置吗 我还有6天时间， 没配额了啊",
+          "link": "https://linux.do/t/topic/3436266",
+          "pubDate": "2026-12-26T21:26:22.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "快过年了，手头紧怎么办？",
+          "link": "https://linux.do/t/topic/3436265",
+          "pubDate": "2026-12-26T21:25:12.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "撬龟壳成功！",
+          "link": "https://linux.do/t/topic/3436264",
+          "pubDate": "2026-12-26T21:23:53.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "大家每天刷社交媒体多少小时？",
+          "link": "https://linux.do/t/topic/3436255",
+          "pubDate": "2026-12-26T21:05:32.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "求推荐一款好用的指纹浏览器",
+          "link": "https://linux.do/t/topic/3436250",
+          "pubDate": "2026-12-26T20:49:42.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "Muse 接管了我的全部社交媒体管理，大佬们都用 Muse 做什么？",
+          "link": "https://linux.do/t/topic/3436248",
+          "pubDate": "2026-12-26T20:41:24.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "gemini 学生认证26-27两天已过两个，第三个尝试中",
+          "link": "https://linux.do/t/topic/3436245",
+          "pubDate": "2026-12-26T20:39:20.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "Google会员",
+          "link": "https://linux.do/t/topic/3436244",
+          "pubDate": "2026-12-26T20:37:51.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "ChatGPT Plus 留着无味弃之可惜，5 小时额度到底能干什么？",
+          "link": "https://linux.do/t/topic/3436243",
+          "pubDate": "2026-12-26T20:37:36.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "佬友们问一下 发公益改怎么发呢 要注意点什么",
+          "link": "https://linux.do/t/topic/3436240",
+          "pubDate": "2026-12-26T20:34:47.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "用Claude的提醒：fake-ip 测着干净不等于 DNS 没漏，非 A/AAAA 查询可能带出你的真实网段",
+          "link": "https://linux.do/t/topic/3436239",
+          "pubDate": "2026-12-26T20:34:21.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "讓新session能找回我和旧session的对话的能力沒人觉得有用吗？",
+          "link": "https://linux.do/t/topic/3436235",
+          "pubDate": "2026-12-26T20:31:43.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "一个Neon通用会员的教程视频",
+          "link": "https://linux.do/t/topic/3436218",
+          "pubDate": "2026-12-26T20:03:43.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "1227谷歌学生认证美区手搓秒过方案经验",
+          "link": "https://linux.do/t/topic/3436213",
+          "pubDate": "2026-12-26T19:53:06.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "头一次见这样的Muse",
+          "link": "https://linux.do/t/topic/3436202",
+          "pubDate": "2026-12-26T19:33:33.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "agent 汇总之公司应用",
+          "link": "https://linux.do/t/topic/3436196",
+          "pubDate": "2026-12-26T19:25:37.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "腾讯网盘内测名额到了",
+          "link": "https://linux.do/t/topic/3436195",
+          "pubDate": "2026-12-26T19:22:32.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "workbuddy 反代掉登录",
+          "link": "https://linux.do/t/topic/3436194",
+          "pubDate": "2026-12-26T19:22:06.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "（水一贴）用6.3astra制作mc风格小短片",
+          "link": "https://linux.do/t/topic/3436191",
+          "pubDate": "2026-12-26T19:21:07.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "刚注册账号就kyc然后被封了",
+          "link": "https://linux.do/t/topic/3436190",
+          "pubDate": "2026-12-26T19:20:56.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "半夜要学死了",
+          "link": "https://linux.do/t/topic/3436189",
+          "pubDate": "2026-12-26T19:20:01.000Z",
+          "source": "LINUX DO"
+        },
+        {
+          "title": "国内外各家旗舰模型鹈鹕测试",
+          "link": "https://linux.do/t/topic/3436178",
+          "pubDate": "2026-12-26T19:05:06.000Z",
+          "source": "LINUX DO"
+        },
         {
           "title": "龟壳撬开了，手机注册过了",
           "link": "https://linux.do/t/topic/3436173",
@@ -16,174 +184,6 @@
           "link": "https://linux.do/t/topic/3436169",
           "pubDate": "2026-12-26T18:51:53.000Z",
           "source": "LINUX DO"
-        },
-        {
-          "title": "求助，想注册一个bybit但是苦于没有信用等级，有没有佬帮我生成一份",
-          "link": "https://linux.do/t/topic/3436164",
-          "pubDate": "2026-12-26T18:42:12.000Z",
-          "source": "LINUX DO"
-        },
-        {
-          "title": "gemini没多久的学生优惠会员就掉了，看看你们的掉了没有。因为这个资格掉了本月会员不会掉，不去看还不知道",
-          "link": "https://linux.do/t/topic/3436155",
-          "pubDate": "2026-12-26T18:36:04.000Z",
-          "source": "LINUX DO"
-        },
-        {
-          "title": "【RelayFor】今天是第三天错误率在8%以下的日子了",
-          "link": "https://linux.do/t/topic/3436151",
-          "pubDate": "2026-12-26T18:34:01.000Z",
-          "source": "LINUX DO"
-        },
-        {
-          "title": "吓哭了，没有Gemini真没法活了",
-          "link": "https://linux.do/t/topic/3436147",
-          "pubDate": "2026-12-26T18:33:14.000Z",
-          "source": "LINUX DO"
-        },
-        {
-          "title": "muse 很蠢怎么办",
-          "link": "https://linux.do/t/topic/3436145",
-          "pubDate": "2026-12-26T18:31:13.000Z",
-          "source": "LINUX DO"
-        },
-        {
-          "title": "0刀ChatGPT Business 终于成了",
-          "link": "https://linux.do/t/topic/3436141",
-          "pubDate": "2026-12-26T18:29:05.000Z",
-          "source": "LINUX DO"
-        },
-        {
-          "title": "已解决-苹果id咨询",
-          "link": "https://linux.do/t/topic/3436132",
-          "pubDate": "2026-12-26T18:25:50.000Z",
-          "source": "LINUX DO"
-        },
-        {
-          "title": "10刀openai官方api额度",
-          "link": "https://linux.do/t/topic/3436120",
-          "pubDate": "2026-12-26T18:21:24.000Z",
-          "source": "LINUX DO"
-        },
-        {
-          "title": "美区苹果id订阅日区谷歌新人gemini",
-          "link": "https://linux.do/t/topic/3436107",
-          "pubDate": "2026-12-26T18:15:09.000Z",
-          "source": "LINUX DO"
-        },
-        {
-          "title": "kettu两个问题",
-          "link": "https://linux.do/t/topic/3436103",
-          "pubDate": "2026-12-26T18:12:26.000Z",
-          "source": "LINUX DO"
-        },
-        {
-          "title": "【求佬友挑刺】整理了一份2027初赴港办卡+薅羊毛+逛吃1日计划（附路线图），请帮看看有没有坑和遗漏",
-          "link": "https://linux.do/t/topic/3436099",
-          "pubDate": "2026-12-26T18:07:11.000Z",
-          "source": "LINUX DO"
-        },
-        {
-          "title": "这个 chatgpt 还是装牛角尖啊，，，，注意力机制有问题，个别提示词怎么看得这么重",
-          "link": "https://linux.do/t/topic/3436097",
-          "pubDate": "2026-12-26T18:06:19.000Z",
-          "source": "LINUX DO"
-        },
-        {
-          "title": "有gemini会员号便宜渠道吗",
-          "link": "https://linux.do/t/topic/3436096",
-          "pubDate": "2026-12-26T18:05:45.000Z",
-          "source": "LINUX DO"
-        },
-        {
-          "title": "跑了这么长时间，第一次触发gemin的 run-workflow技能",
-          "link": "https://linux.do/t/topic/3436087",
-          "pubDate": "2026-12-26T17:59:11.000Z",
-          "source": "LINUX DO"
-        },
-        {
-          "title": "分享一个好用的 Mac 控制 iOS 的 App：Device MCP",
-          "link": "https://linux.do/t/topic/3436072",
-          "pubDate": "2026-12-26T17:46:11.000Z",
-          "source": "LINUX DO"
-        },
-        {
-          "title": "在顶级lab工作真是巨大的privilege",
-          "link": "https://linux.do/t/topic/3436065",
-          "pubDate": "2026-12-26T17:42:16.000Z",
-          "source": "LINUX DO"
-        },
-        {
-          "title": "有好几台电脑时，就会发现豆包工作真的太方便了",
-          "link": "https://linux.do/t/topic/3436062",
-          "pubDate": "2026-12-26T17:40:47.000Z",
-          "source": "LINUX DO"
-        },
-        {
-          "title": "🚀全网首发！被连封2个号，损失近2000后，我彻底破解了Claude客户端的风控上报逻辑，颠覆想象！来看它都会采集你的哪些数据？(附我做的防检测插件)",
-          "link": "https://linux.do/t/topic/3436061",
-          "pubDate": "2026-12-26T17:40:14.000Z",
-          "source": "LINUX DO"
-        },
-        {
-          "title": "我的GCP怎么不用预付款",
-          "link": "https://linux.do/t/topic/3436056",
-          "pubDate": "2026-12-26T17:37:29.000Z",
-          "source": "LINUX DO"
-        },
-        {
-          "title": "这chatgpt真给我整笑了",
-          "link": "https://linux.do/t/topic/3436045",
-          "pubDate": "2026-12-26T17:26:49.000Z",
-          "source": "LINUX DO"
-        },
-        {
-          "title": "做ncnn的大佬，也被离职了",
-          "link": "https://linux.do/t/topic/3436039",
-          "pubDate": "2026-12-26T17:22:54.000Z",
-          "source": "LINUX DO"
-        },
-        {
-          "title": "给codex一个什么任务能让她蹬一晚上，直到把额度消耗完",
-          "link": "https://linux.do/t/topic/3436030",
-          "pubDate": "2026-12-26T17:20:36.000Z",
-          "source": "LINUX DO"
-        },
-        {
-          "title": "薅了圣诞GPT Team羊毛但使用不了，求助🥹",
-          "link": "https://linux.do/t/topic/3436024",
-          "pubDate": "2026-12-26T17:19:05.000Z",
-          "source": "LINUX DO"
-        },
-        {
-          "title": "睡前抽5个gpt接码",
-          "link": "https://linux.do/t/topic/3435994",
-          "pubDate": "2026-12-26T17:05:02.000Z",
-          "source": "LINUX DO"
-        },
-        {
-          "title": "【请给 AI 以岁月】年度总结提示词",
-          "link": "https://linux.do/t/topic/3435973",
-          "pubDate": "2026-12-26T16:54:33.000Z",
-          "source": "LINUX DO"
-        },
-        {
-          "title": "【开源推广】Flick：macOS 上的鼠标侧键快捷面板",
-          "link": "https://linux.do/t/topic/3435967",
-          "pubDate": "2026-12-26T16:53:44.000Z",
-          "source": "LINUX DO"
-        },
-        {
-          "title": "有佬用过orca或者multica嘛？",
-          "link": "https://linux.do/t/topic/3435946",
-          "pubDate": "2026-12-26T16:42:55.000Z",
-          "source": "LINUX DO"
-        },
-        {
-          "title": "求适合中文文案策划性价比大模型",
-          "link": "https://linux.do/t/topic/3435940",
-          "pubDate": "2026-12-26T16:41:00.000Z",
-          "source": "LINUX DO"
         }
       ]
     },
@@ -191,6 +191,12 @@
       "ok": true,
       "count": 40,
       "items": [
+        {
+          "title": "咕支付宝通用红包1-6元 天天可领",
+          "link": "https://cjx8.com/post/2299552",
+          "pubDate": null,
+          "source": "超级线报"
+        },
         {
           "title": "丐柠季已售罄，温馨提示早点休息",
           "link": "https://cjx8.com/post/2299551",
@@ -422,12 +428,6 @@
         {
           "title": "丐库存告急，有反馈看自己",
           "link": "https://cjx8.com/post/2299512",
-          "pubDate": null,
-          "source": "超级线报"
-        },
-        {
-          "title": "赚京东超市免单自测可能有水",
-          "link": "https://cjx8.com/post/2299508",
           "pubDate": null,
           "source": "超级线报"
         }
